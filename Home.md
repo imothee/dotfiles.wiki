@@ -9,5 +9,8 @@ config config status.showUntrackedFiles no
 To install on a new machine
 
 ```
-git clone --separate-git-dir=~/.dotfiles git@github.com:imothee/dotfiles.git ~
+git clone --bare git@github.com:imothee/dotfiles.git $HOME/.dotfiles
+alias config='/usr/bin/git --git-dir=$HOME/.dotfiles/ --work-tree=$HOME'
+config config status.showUntrackedFiles no
+config submodule update --recursive --init
 ```
