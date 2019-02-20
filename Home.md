@@ -17,5 +17,5 @@ config submodule update --recursive --init
 
 Fix the copy paste issues
 ```
-brew install reattach-to-user-namespace
+brew install tmux zsh reattach-to-user-namespace
 ```
